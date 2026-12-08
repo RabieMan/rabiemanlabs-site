@@ -8,4 +8,5 @@
 - תגי החנויות בכרטיסים: תג פעיל רק לחנות שבה האפליקציה כבר חיה, אחרת תג אפור "בקרוב" (RechevLab: App Store פעיל מ-7.12.2026, Google Play בקרוב).
 - `RabieMan.github.io` הישן נשאר בשביל קבצי האימות של הקישורים העמוקים (`.well-known`) ומפנה לכאן.
 - קשר: contact@rabiemanlabs.com (כפתור "שליחת מייל" והעתקת הכתובת; בלי קישור ל-GitHub מ-4.12.2026, גם לא בנתונים למנועי חיפוש; שם בעלים לא מופיע, המייל בנתונים: contact@)
+- `.well-known/security.txt` (RFC 9116, 8.12.2026): לאן מדווחים על בעיית אבטחה – security@rabiemanlabs.com (catch-all ב-Cloudflare ← Gmail). שדה `Expires` מתחדש פעם בשנה; התזכורת ב-`renewals.json` של RabieMan-Index. `.nojekyll` הוא מה שמאפשר ל-Pages להגיש את התיקייה.
 - `sitemap.xml`: רק דפים ב-rabiemanlabs.com ובתת-דומיינים שלו (נכס "דומיין" ב-Google Search Console, אומת 5.12.2026). אתר אפליקציה נכנס למפה כשהוא עובר ל-`<app>.rabiemanlabs.com`.

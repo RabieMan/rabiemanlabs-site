@@ -1,0 +1,7 @@
+# RabieMan Labs – security contact (RFC 9116)
+# Found a security issue in rabiemanlabs.com, an app site (*.rabiemanlabs.com) or a RabieMan Labs app?
+# Please write to us privately before publishing. We have no paid bug bounty.
+Contact: mailto:security@rabiemanlabs.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: he, en, ar
+Canonical: https://rabiemanlabs.com/.well-known/security.txt
