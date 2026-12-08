@@ -3,7 +3,7 @@
 האתר של RabieMan Labs: https://rabiemanlabs.com (GitHub Pages, דומיין ב-Cloudflare).
 
 - דף הבית בשלוש שפות (עברית, ערבית, אנגלית) והצהרת נגישות.
-- אתרי האפליקציות עוברים לתת-דומיינים: MitarLab ב-mitarlab.rabiemanlabs.com (5.12.2026), RechevLab ב-rechevlab.rabiemanlabs.com (6.12.2026), TabuMap ב-tabumap.rabiemanlabs.com (כרטיס ומפת אתר 7.12.2026; האפליקציה עברה ב-1.2.0). השאר נשארים בינתיים ב-`rabieman.github.io/<app>-site/`.
+- אתרי האפליקציות עוברים לתת-דומיינים: MitarLab ב-mitarlab.rabiemanlabs.com (5.12.2026), RechevLab ב-rechevlab.rabiemanlabs.com (6.12.2026), TabuMap ב-tabumap.rabiemanlabs.com (כרטיס ומפת אתר 7.12.2026; האפליקציה עברה ב-1.2.0; בכרטיס נוספה שכבת הייעוד של 1.3.0, 8.12.2026). השאר נשארים בינתיים ב-`rabieman.github.io/<app>-site/`.
 - תגי החנויות בכרטיסים: תג פעיל רק לחנות שבה האפליקציה כבר חיה, אחרת תג אפור "בקרוב" (RechevLab: App Store פעיל מ-7.12.2026, Google Play בקרוב).
 - `RabieMan.github.io` הישן נשאר בשביל קבצי האימות של הקישורים העמוקים (`.well-known`) ומפנה לכאן.
 - קשר: contact@rabiemanlabs.com (כפתור "שליחת מייל" והעתקת הכתובת; בלי קישור ל-GitHub מ-4.12.2026, גם לא בנתונים למנועי חיפוש; שם בעלים לא מופיע, המייל בנתונים: contact@)
