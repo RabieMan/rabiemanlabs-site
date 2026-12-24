@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rabiemanlabs.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://rabiemanlabs.com/accessibility.html</loc>
@@ -14,14 +14,18 @@
   </url>
   <url>
     <loc>https://nominacode.rabiemanlabs.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://rechevlab.rabiemanlabs.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://tabumap.rabiemanlabs.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://zikaron.rabiemanlabs.com/</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>
