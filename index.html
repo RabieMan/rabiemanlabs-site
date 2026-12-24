@@ -102,6 +102,17 @@ header b{font-size:20px;letter-spacing:.3px}
 @property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
 @keyframes spin{to{--a:360deg}}
 .emblem{display:block;width:100%;height:100%;border-radius:50%;margin:0}
+/* emblem life (24.12.2026): breathing glow, a light sweep every 6s, a rare electric flicker, a spark on the ring, a slight tilt after the pointer */
+.logo{position:relative;display:block;width:100%;height:100%;border-radius:50%;animation:breathe 4.5s ease-in-out infinite;transform:perspective(600px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s var(--ease-out)}
+.logo .emblem{animation:lift 4.5s ease-in-out infinite,flicker 7s steps(1) infinite}
+@keyframes breathe{0%,100%{box-shadow:0 0 10px 1px rgba(56,198,255,.28)}50%{box-shadow:0 0 26px 6px rgba(56,198,255,.55),0 0 46px 10px rgba(255,138,28,.22)}}
+@keyframes lift{0%,100%{filter:brightness(1) saturate(1)}50%{filter:brightness(1.07) saturate(1.12)}}
+@keyframes flicker{0%,92%,100%{opacity:1}93%{opacity:.55}94%{opacity:1}95.5%{opacity:.7}96.5%{opacity:1}}
+.sweep{position:absolute;inset:0;border-radius:50%;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.55) 49%,rgba(140,220,255,.35) 51%,transparent 58%) no-repeat;background-size:250% 100%;background-position:150% 0;animation:sweep 6s var(--ease-out) infinite}
+@keyframes sweep{0%,55%{background-position:150% 0}85%,100%{background-position:-60% 0}}
+.spark{position:absolute;inset:-6px;border-radius:50%;pointer-events:none;animation:orbit 5s linear infinite}
+.spark:before{content:"";position:absolute;top:-3px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#fff;box-shadow:0 0 8px 3px var(--cy),0 0 18px 6px rgba(255,138,28,.6)}
+@keyframes orbit{to{transform:rotate(360deg)}}
 .hrow h1{margin:0}
 .hero h1{text-wrap:balance;font-size:clamp(32px,6vw,54px);line-height:1.12;margin:0 0 16px;font-weight:900;letter-spacing:-.01em}
 html[lang="ar"] .hero h1{line-height:1.32}
@@ -210,7 +221,7 @@ html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l
 
 <section class="hero">
  <div class="hrow">
- <span class="halo"><img class="emblem" src="img/rabieman-labs.webp" alt="RabieMan Labs logo" width="180" height="180"></span>
+ <span class="halo"><span class="logo"><img class="emblem" src="img/rabieman-labs.webp" alt="RabieMan Labs logo" width="180" height="180"><span class="sweep" aria-hidden="true"></span></span><span class="spark" aria-hidden="true"></span></span>
  <div>
  <h1 data-l="he">הנדסת תוכנה מתקדמת. <br><span>חוויית משתמש מוקפדת.</span></h1>
  <h1 data-l="ar">هندسة برمجيات متقدمة. <br><span>وتجربة مستخدم متقنة.</span></h1>
@@ -355,6 +366,7 @@ html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l
  var items=document.querySelectorAll('h2,.about,.cap,.app,.lab,.cbox'),dl=[0,70,120,160,190];
  var ci=0;items.forEach(function(el){el.classList.add('rv');if(el.classList.contains('cap')){el.style.setProperty('--dl',dl[ci++%dl.length]+'ms')}});
  if('IntersectionObserver' in window&&!R){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});items.forEach(function(el){io.observe(el)})}else{items.forEach(function(el){el.classList.add('in')})}
+ if(!R&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){var hr=document.querySelector('.hrow'),lg=document.querySelector('.logo');if(hr&&lg){hr.addEventListener('pointermove',function(e){var r=lg.getBoundingClientRect(),x=Math.max(-1,Math.min(1,(e.clientX-r.left-r.width/2)/r.width)),y=Math.max(-1,Math.min(1,(e.clientY-r.top-r.height/2)/r.height));lg.style.setProperty('--ry',(x*14).toFixed(1)+'deg');lg.style.setProperty('--rx',(-y*14).toFixed(1)+'deg')});hr.addEventListener('pointerleave',function(){lg.style.setProperty('--ry','0deg');lg.style.setProperty('--rx','0deg')})}}
  if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){document.querySelectorAll('.cap,.app,.cbox').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')})})}
 
  var cm=document.getElementById('copyMail');if(cm)cm.addEventListener('click',function(){var ok=cm.querySelector('.cmOk');try{navigator.clipboard.writeText('contact@rabiemanlabs.com').then(function(){ok.hidden=false;setTimeout(function(){ok.hidden=true},1600)})}catch(e){location.href='mailto:contact@rabiemanlabs.com'}});
